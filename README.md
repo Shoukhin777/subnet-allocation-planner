@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Allocate aligned IPv4 or IPv6 address blocks without overlapping declared reserved ranges.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Canonical address pool, reservations and requested prefix lengths |
+| Output | Allocated blocks and unplaceable requests |
+| Limits | Greedy offline IP planning; no live IPAM or device configuration. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py pool.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Cidr #Ipam #Ipv6 #NetworkPlanning #Python #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Allocate aligned IPv4 or IPv6 subnets from a declared address pool around reserved ranges.
 
 ## Usage (Python 3.10+)

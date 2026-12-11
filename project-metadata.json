@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "subnet-allocation-planner",
+  "title": "Subnet Allocation Planner",
+  "summary": "Allocate aligned IPv4 or IPv6 address blocks without overlapping declared reserved ranges.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py pool.json",
+    "inputs": "Canonical address pool, reservations and requested prefix lengths",
+    "outputs": "Allocated blocks and unplaceable requests",
+    "documentation": "README.md",
+    "limitations": "Greedy offline IP planning; no live IPAM or device configuration."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "cidr",
+    "ipam",
+    "ipv6",
+    "network-planning",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Cidr",
+    "#Ipam",
+    "#Ipv6",
+    "#NetworkPlanning",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Allocate aligned IPv4 or IPv6 address blocks without overlapping declared reserved ranges. Inputs: Canonical address pool, reservations and requested prefix lengths. Outputs: Allocated blocks and unplaceable requests. Limits: Greedy offline IP planning; no live IPAM or device configuration.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}
